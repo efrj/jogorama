@@ -16,6 +16,7 @@
   de barra/saída).
 - Batalha: clique direto no campo inimigo.
 - Campo Minado: clique para abrir, botão direito (ou “Modo: marcar”) para bandeira.
+- Dino Runner: Espaço/↑ ou toque para pular; ↓ segurado (ou botão Abaixar) para agachar.
 - Dominó: clique numa pedra válida da sua mão; compre/passe se travar.
 - Paciência: clique no estoque para comprar; selecione carta(s) e depois a
   fundação ou a coluna de destino.

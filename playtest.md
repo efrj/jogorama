@@ -47,6 +47,7 @@ PASS mancala armazém + repete vez
 - Mancala: semeadura pula armazém adversário, captura e turno extra ok.
 - Dominó: encaixe nas pontas, compra/passa, batida e trava por pontos.
 - Campo Minado: 10/40/99 minas por nível, 1º clique seguro, cascata, bandeira, vitória/derrota.
+- Dino Runner: pulo sobe e pousa, agachar reduz altura, cacto colide, placar sobe e pausa/retoma.
 - Paciência: compra 1/3, fundação Ás→Rei, coluna alterna cor, reciclagem ok.
 
 ## Waivers aplicados

@@ -52,7 +52,13 @@ Três níveis: Iniciante 9x9/10, Intermediário 16x16/40, Avançado 16x30/99.
 O número indica minas vizinhas; o primeiro clique nunca explode.
 Bandeira com botão direito ou “Modo: marcar”. Vence ao abrir todas as casas seguras.
 
-## 12. Paciência Klondike
+## 12. Dino Runner
+Corredor lateral estilo Chrome offline, em canvas 640x180. Espaço/↑/W ou
+toque pula os cactos; ↓/S segurado abaixa (passa sob o pássaro e acelera a
+queda). A velocidade cresce com a pontuação; pássaros surgem após 250 pontos.
+Colidir encerra e mostra o recorde da sessão.
+
+## 13. Paciência Klondike
 Fundações do Ás ao Rei por naipe. Colunas alternam cores em ordem decrescente;
 só Rei em casa vazia. Clique no estoque compra 1/3; estoque vazio recicla.
 Movimento por clique (seleciona → destino). Vence ao completar as 4 fundações.

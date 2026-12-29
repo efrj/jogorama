@@ -84,6 +84,10 @@ table.grade td {
 .carta.preta { color: #20242a; }
 .carta.verso { background: #2f6b4f; color: #fff; }
 .carta.selecionada { outline: 3px solid #b3541e; }
+.jogo-canvas {
+  display: block; width: 100%; max-width: 640px; height: auto;
+  margin: 0 auto; background: #f7f7f2; border: 1px solid #5c6b58;
+}
 .fileira { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 6px; margin-bottom: 10px; }
 .monte { min-width: 70px; min-height: 84px; border: 1px dashed #8b8270; border-radius: 8px; padding: 4px; }
 .pequeno { font-size: 12px; color: #4d554a; }

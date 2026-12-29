@@ -1,6 +1,6 @@
 {
   "name": "jogorama",
-  "version": "1.0.0",
+  "version": "1.2.0",
   "description": "Colecao offline com 10 jogos de tabuleiro tradicionais + Paciencia Klondike.",
   "type": "commonjs",
   "scripts": {

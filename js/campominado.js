@@ -39,6 +39,11 @@ const CampoMinado = {
     this.desenhar();
   },
 
+  parar() {
+    clearInterval(this.timer);
+    this.timer = null;
+  },
+
   dentro(l, c) {
     const N = this.NIVEIS[this.nivel];
     return l >= 0 && l < N.l && c >= 0 && c < N.c;

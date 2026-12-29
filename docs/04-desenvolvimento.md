@@ -32,3 +32,4 @@ node --check js/velha.js  # checagem de sintaxe por arquivo
 - Ludo e gamão usam modelos simplificados de captura/saída documentados nas regras.
 - Paciência sem arrastar e sem desfazer; fundação aceita 1 carta por clique.
 - Campo Minado sem acorde (abrir vizinhos pelo número) e sem recorde salvo.
+- Dino Runner sem modo noturno nem recorde persistente (recorde vale só na sessão).

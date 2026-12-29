@@ -1,8 +1,9 @@
 /* Catálogo e boot do Jogorama. */
-const JOGOS = [Velha, Damas, Xadrez, Ludo, Trilha, Reversi, Gamao, Batalha, Mancala, Domino, CampoMinado, Paciencia];
+const JOGOS = [Velha, Damas, Xadrez, Ludo, Trilha, Reversi, Gamao, Batalha, Mancala, Domino, CampoMinado, Dino, Paciencia];
 let atual = JOGOS[0];
 
 function abrir(jogo) {
+  if (atual && atual !== jogo && typeof atual.parar === 'function') atual.parar();
   atual = jogo;
   document.querySelectorAll('#listaJogos button').forEach(b => b.classList.toggle('ativo', b.dataset.id === jogo.id));
   jogo.montar();
