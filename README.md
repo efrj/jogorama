@@ -1,12 +1,12 @@
 # Jogorama
 
-Coleção offline com 10 jogos de tabuleiro tradicionais + Paciência Klondike.
-HTML + CSS + JS vanilla, zero dependências, sem rede.
+Coleção offline com 10 jogos de tabuleiro tradicionais + Campo Minado +
+Paciência Klondike (12 jogos). HTML + CSS + JS vanilla, zero dependências, sem rede.
 
 ## Jogos
 
 Jogo da Velha · Damas · Xadrez · Ludo · Trilha (Moinho) · Reversi ·
-Gamão · Batalha Naval · Mancala (Kalah) · Dominó · Paciência (Klondike)
+Gamão · Batalha Naval · Mancala (Kalah) · Dominó · Campo Minado · Paciência (Klondike)
 
 ## Rodar
 

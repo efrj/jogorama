@@ -15,6 +15,7 @@
 - Gamão: role os dados, selecione a origem e depois a casa (ou use os botões
   de barra/saída).
 - Batalha: clique direto no campo inimigo.
+- Campo Minado: clique para abrir, botão direito (ou “Modo: marcar”) para bandeira.
 - Dominó: clique numa pedra válida da sua mão; compre/passe se travar.
 - Paciência: clique no estoque para comprar; selecione carta(s) e depois a
   fundação ou a coluna de destino.

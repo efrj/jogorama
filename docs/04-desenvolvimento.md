@@ -31,3 +31,4 @@ node --check js/velha.js  # checagem de sintaxe por arquivo
 - Xadrez sem roque/en passant; promoção fixa a dama.
 - Ludo e gamão usam modelos simplificados de captura/saída documentados nas regras.
 - Paciência sem arrastar e sem desfazer; fundação aceita 1 carta por clique.
+- Campo Minado sem acorde (abrir vizinhos pelo número) e sem recorde salvo.

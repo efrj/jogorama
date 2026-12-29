@@ -24,5 +24,6 @@ Porta padrão `8080` (`PORT` sobrescreve).
 ## Convenções
 
 - Jogador 1 = brancas/baixo/você; jogador 2 = pretas/topo/CPU.
+- Campo Minado e Paciência são solo (sem jogador 2 nem CPU).
 - CPU joga após 350–700 ms para a interface atualizar antes.
 - Nenhum estado sai do navegador; não há login nem salvamento em servidor.

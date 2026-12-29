@@ -1,7 +1,7 @@
 # Jogorama — visão geral
 
-Coleção offline com 10 jogos de tabuleiro tradicionais + Paciência Klondike,
-em HTML + CSS + JS vanilla, sem dependências e sem rede.
+Coleção offline com 10 jogos de tabuleiro tradicionais + Campo Minado +
+Paciência Klondike (12 jogos), em HTML + CSS + JS vanilla, sem dependências e sem rede.
 
 ## Jogos incluídos
 
@@ -17,7 +17,8 @@ em HTML + CSS + JS vanilla, sem dependências e sem rede.
 | 8 | Batalha Naval | `js/batalha.js` | jogador vs CPU |
 | 9 | Mancala Kalah | `js/mancala.js` | 2P local, vs CPU |
 | 10 | Dominó | `js/domino.js` | jogador vs CPU |
-| 11 | Paciência Klondike | `js/paciencia.js` | 1 jogador, compra 1/3 |
+| 11 | Campo Minado | `js/campominado.js` | solo, 3 níveis (9x9 a 16x30) |
+| 12 | Paciência Klondike | `js/paciencia.js` | 1 jogador, compra 1/3 |
 
 ## Como rodar
 

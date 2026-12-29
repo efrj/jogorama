@@ -1,5 +1,5 @@
 /* Catálogo e boot do Jogorama. */
-const JOGOS = [Velha, Damas, Xadrez, Ludo, Trilha, Reversi, Gamao, Batalha, Mancala, Domino, Paciencia];
+const JOGOS = [Velha, Damas, Xadrez, Ludo, Trilha, Reversi, Gamao, Batalha, Mancala, Domino, CampoMinado, Paciencia];
 let atual = JOGOS[0];
 
 function abrir(jogo) {

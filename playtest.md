@@ -46,6 +46,7 @@ PASS mancala armazém + repete vez
 - Batalha: tiro marca água/fogo, acerto repete, frota afundada vence.
 - Mancala: semeadura pula armazém adversário, captura e turno extra ok.
 - Dominó: encaixe nas pontas, compra/passa, batida e trava por pontos.
+- Campo Minado: 10/40/99 minas por nível, 1º clique seguro, cascata, bandeira, vitória/derrota.
 - Paciência: compra 1/3, fundação Ás→Rei, coluna alterna cor, reciclagem ok.
 
 ## Waivers aplicados

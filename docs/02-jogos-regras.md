@@ -47,7 +47,12 @@ pula o armazém adversário. Última no próprio armazém = joga de novo;
 e passa. Bater (mão vazia) vence; travado (sem jogada e sem monte) vence
 a menor soma na mão.
 
-## 11. Paciência Klondike
+## 11. Campo Minado
+Três níveis: Iniciante 9x9/10, Intermediário 16x16/40, Avançado 16x30/99.
+O número indica minas vizinhas; o primeiro clique nunca explode.
+Bandeira com botão direito ou “Modo: marcar”. Vence ao abrir todas as casas seguras.
+
+## 12. Paciência Klondike
 Fundações do Ás ao Rei por naipe. Colunas alternam cores em ordem decrescente;
 só Rei em casa vazia. Clique no estoque compra 1/3; estoque vazio recicla.
 Movimento por clique (seleciona → destino). Vence ao completar as 4 fundações.

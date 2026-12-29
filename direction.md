@@ -1,7 +1,8 @@
 # Jogorama — direction
 
-Brief: coleção offline com 10 jogos de tabuleiro tradicionais + Paciência (Klondike),
-rodando no navegador a partir deste repositório, sem dependências externas.
+Brief: coleção offline com 10 jogos de tabuleiro tradicionais + Campo Minado +
+Paciência (Klondike) — 12 jogos — rodando no navegador a partir deste
+repositório, sem dependências externas.
 
 Escopo fechado (11 jogos):
 1. Jogo da Velha — 2P local + CPU
@@ -14,7 +15,8 @@ Escopo fechado (11 jogos):
 8. Batalha Naval (10x10, vs CPU)
 9. Mancala Kalah (6+1) — 2P local + CPU
 10. Dominó (compra, jogador vs CPU)
-11. Paciência Klondike (1 jogador, compra 1/3, clique-para-mover)
+11. Campo Minado (solo, 3 níveis, primeiro clique seguro)
+12. Paciência Klondike (1 jogador, compra 1/3, clique-para-mover)
 
 Stack: HTML + CSS + JS vanilla, zero dependências, som via WebAudio,
 fonte do sistema (pilha nativa). Servidor próprio `server.js` (Node) + `npm start`.
